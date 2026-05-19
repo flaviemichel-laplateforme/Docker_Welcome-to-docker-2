@@ -1,18 +1,26 @@
 ## "L'erreur présente à la page 4 du sujet est docker-version. La syntaxe correcte sous Windows/Linux nécessite un espace et deux tirets : docker --version."
 
-[docker-version erreur](images\1.2 Ces commandes permettent de valider l'état de ton moteur Docker.png)
+![docker-version erreur](images/1.2%20Ces%20commandes%20permettent%20de%20valider%20l%27%C3%A9tat%20de%20ton%20moteur%20Docker.png)
 
 ## docker -version
 
-[docker -verision succès](images\Ces commandes permettent de valider l'état de ton moteur Docker.png)
+![docker -verision succès](images/Ces%20commandes%20permettent%20de%20valider%20l%27%C3%A9tat%20de%20ton%20moteur%20Docker.png)
 
 ## Récupérer et lancer l'image officielle
 
-[docker pull docker/welcome-to-docker](images\2 Récupérer l'image officielle (Pull)r.png)
+![docker pull docker/welcome-to-docker](images/2%20R%C3%A9cup%C3%A9rer%20l%27image%20officielle%20%28Pull%29r.png)
 
 ## vérifie que l'image est bien présente sur ton PC
 
-[docker images](images\5 docker images .png)
+![docker images](images/5%20docker%20images%20.png)
+
+## Construire et lancer le conteneur
+
+![docker run -it --rm -p 8020:80 “welcome-to-docker”](<images/3%20Construire%20et%20lancer%20le%20conteneur%20(Run).png>)
+
+## Résultat localhost 8020
+
+![Résultat affichage 8020](images/4%20Localhost%208020.png)
 
 ## Nettoyage Docker
 
